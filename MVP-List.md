@@ -19,31 +19,31 @@ The Academy is an Instructables clone currently designed to have a light helleni
   * 2-3 seeds for later testing.
 
 ### 4 Media (2 days.)
-  *Users can add photos to their own published lessons. 
-  *Users can add videos to their own published lessons. 
-  *Lessons are refactored to allow photos and videos at creation. 
-  *Styled
+  * Users can add photos to their own published lessons. 
+  * Users can add videos to their own published lessons. 
+  * Lessons are refactored to allow photos and videos at creation. 
+  * Styled
 
 ### 5. Comments (1 day.)
-  *Logged in users can comment on Lessons
-  *Comments are made as either Tips, Questions, or Comments, and are easily identified as such. 
-  *Users can reply to comments. 
-  *Users can delete, and edit comments they've already made. 
-  *Comments appear on Lessons Pages and user profile Pages. 
-  *Styled
+  * Logged in users can comment on Lessons
+  * Comments are made as either Tips, Questions, or Comments, and are easily identified as such. 
+  * Users can reply to comments. 
+  * Users can delete, and edit comments they've already made. 
+  * Comments appear on Lessons Pages and user profile Pages. 
+  * Styled
 
 ### 6. Homepage (1 day)
-  *Website url links to a homepage which shows a number of lessons. 
-  *Styled
+  * Website url links to a homepage which shows a number of lessons. 
+  * Styled
 
 ### 7. Search-bar (1.5 day.)
-  *A search bar allows visitors to search for Lessons and Users using keywords. 
-  *styled
+  * A search bar allows visitors to search for Lessons and Users using keywords. 
+  * styled
 
 ### Bonus 1: User Profiles
-  *Each user has a profile page
-  *Profile page shows user's comments. 
-  *Profile page shows user's Lessons
+  * Each user has a profile page
+  * Profile page shows user's comments. 
+  * Profile page shows user's Lessons
 
 ### Bonus 2: Views, likes, favorites.
   *Each Lesson tracks the number of times its been viewed.
