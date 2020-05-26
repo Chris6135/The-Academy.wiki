@@ -21,10 +21,29 @@ Lessons
 | id | Integer|not null, primary key |
 | title|string|not null, indexed|
 | photo | blob|not null|
-| author_id| Integer| not null|
+| author_id| Integer| not null, foreign_id|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
 Steps 
 
+| Column Name     | Data Type |  Details |
+| ----------- | ----------- |-------|
+| id | Integer|not null, primary key |
+| title|string|not null, indexed|
+| body |text |not null|
+| lesson_id| Integer| not null, foreign_id|
+|created_at|datetime| not null|
+|updated_at|datetime| not null| 
 
+comments
+
+| Column Name     | Data Type |  Details |
+| ----------- | ----------- |-------|
+| id | Integer|not null, primary key |
+| body|string|not null|
+| parent_id|integer|foreign_id|
+| lesson_id| Integer| not null, foreign_id|
+|author_ id| integer| not null, foreign_id|
+|created_at|datetime| not null|
+|updated_at|datetime| not null| 
