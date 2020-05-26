@@ -82,4 +82,5 @@
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
+* `photo` is currently being stored as a _blob_, though this could easily be changed to an external _url_ if storing photos in the db is discouraged. 
 
