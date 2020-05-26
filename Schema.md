@@ -7,7 +7,7 @@
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
 | username|string|not null, indexed, unique|
-| email | string|not null, primary key |
+| email | string|not null, primary key, unique |
 |profile_photo_id|integer |foreign_id | 
 | password_digest|string|not null|
 | session_token| string|not null,, indexed,unique |
@@ -15,6 +15,9 @@
 |updated_at|datetime| not null| 
 
 * indexed on `username, unique: true`
+* indexed on `email, unique: true`
+* indexed on `session_token, unique: true`
+* `profile_photo_id` references `photos`
 
 
 ## Lessons 
@@ -23,21 +26,32 @@
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
 | title|string|not null, indexed|
-| photo_id | integer|not null, foreign_id|
-| author_id| Integer| not null, foreign_id|
+| photo_id | integer|not null, foreign_id, indexed|
+| author_id| Integer| not null, foreign_id, indexed|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
+
+* indexed on `photo_id, unique: true`
+* indexed on `author_id, unique: true`
+* `photo_id` references `photos`
+* `author_id` references `users`
+
 
 ## Steps 
 
 | Column Name     | Data Type |  Details |
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
-| title|string|not null, indexed|
+| title|string|not null|
 | body |text |not null|
-| lesson_id| Integer| not null, foreign_id|
+| lesson_id| Integer| not null, foreign_id, indexed|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
+
+
+* indexed on `lesson_id, unique: true`
+* `lesson_id` references `lessons`
+
 
 ## comments
 
@@ -45,11 +59,20 @@
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
 | body|string|not null|
-| parent_id|integer|foreign_id|
-| lesson_id| Integer| not null, foreign_id|
-|author_ id| integer| not null, foreign_id|
+| parent_id|integer|foreign_id, indexed|
+| lesson_id| Integer| not null, foreign_id, indexed|
+|author_ id| integer| not null, foreign_id, indexed|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
+
+* indexed on `parent_id, unique: true`
+* indexed on `lesson_id, unique: true`
+* indexed on `author_id, unique: true`
+* `parent_id` references `comments`
+* `lesson_id` references `lessons`
+* `author_id` references `users`
+
+
 
 ## Photos
 | Column Name     | Data Type |  Details |
