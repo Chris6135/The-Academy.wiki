@@ -46,22 +46,22 @@ The Academy is an Instructables clone currently designed to have a light helleni
   * Profile page shows user's Lessons
 
 ### Bonus 2: Views, likes, favorites.
-  *Each Lesson tracks the number of times its been viewed.
-  *Users can like Lessons. 
-  *Users can 'favorite' lessons. 
-  *Lessons will display how many times they've been liked
-  *Lessons will display how many times they've been added to a users favorite list. 
-  *Users's Favorited lessons are accessible to anyone via their profiles. 
-  *User's profiles will display the sum of likes, views, and favorites from all of their authored lessons. 
+  * Each Lesson tracks the number of times its been viewed.
+  * Users can like Lessons. 
+  * Users can 'favorite' lessons. 
+  * Lessons will display how many times they've been liked
+  * Lessons will display how many times they've been added to a users favorite list. 
+  * Users's Favorited lessons are accessible to anyone via their profiles. 
+  * User's profiles will display the sum of likes, views, and favorites from all of their authored lessons. 
 
 ### Bonus 3: Followers
-  *Users can follow other users
-  *User's homepages will show lessons made by followed authors before others. 
+  * Users can follow other users
+  * User's homepages will show lessons made by followed authors before others. 
 
 ### Bonus 3: Content Categories. 
-  *Lessons will be refactored to include content tags. 
-  *The homepage will be refactored to have links to "content pages" 
-  *Content pages will only display lessons with a certain shared content tag. 
+  * Lessons will be refactored to include content tags. 
+  * The homepage will be refactored to have links to "content pages" 
+  * Content pages will only display lessons with a certain shared content tag. 
 
 ### Bonus 4: Auto PDFs
   * creating a lesson will automatically generate a link to a PDF version of the lesson. 
