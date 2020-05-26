@@ -5,9 +5,11 @@ The Academy is an Instructables clone currently designed to have a light helleni
 ### 1. Hosting On Heroku
 
 ### 2. New accounts, secure login, and demo login (2 days.)
-  
+  * Users can sign up, be signed in, log out, and be able to resign in with the original information.
+  * Users can use a Demo Login button to activate a dummy account and test features. 
 
 ### 3. Lessons (3 days.)
+  * users
 
 ### 4 Media (2 days.)
 
