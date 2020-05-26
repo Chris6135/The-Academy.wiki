@@ -3,7 +3,7 @@
 
     Users
 
-| column name     | Data Type |  Details |
+| Column Name     | Data Type |  Details |
 | ----------- | ----------- |-------|
-| Header      | Title       |dummy |
-| Paragraph   | Text        |dummy|
+| id | Integer|not null, primary key |
+| username|string|not null, indexed, unique|
