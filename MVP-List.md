@@ -39,6 +39,7 @@ The Academy is an Instructables clone currently designed to have a light helleni
 ### 7. Search-bar (1.5 day.)
   * A search bar allows visitors to search for Lessons and Users using keywords. 
   * styled
+-----------------------------
 
 ### Bonus 1: User Profiles
   * Each user has a profile page
