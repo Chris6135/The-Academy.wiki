@@ -18,9 +18,9 @@ The Academy is an Instructables clone currently designed to have a light helleni
 
 ### * Bonus 1: Views and Followers
 
-### * Bonus 2: Content Categories. 
+### *  Bonus 2: Content Categories. 
 
-### * Bonus 3: Auto PDFs
+### *  Bonus 3: Auto PDFs
 
 
 
