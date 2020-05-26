@@ -15,7 +15,7 @@
 |updated_at|datetime| not null| 
 
 
-Lessons 
+## Lessons 
 
 | Column Name     | Data Type |  Details |
 | ----------- | ----------- |-------|
@@ -26,7 +26,7 @@ Lessons
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
-Steps 
+## Steps 
 
 | Column Name     | Data Type |  Details |
 | ----------- | ----------- |-------|
@@ -37,7 +37,7 @@ Steps
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
-comments
+## comments
 
 | Column Name     | Data Type |  Details |
 | ----------- | ----------- |-------|
@@ -49,7 +49,7 @@ comments
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
-Photos
+## Photos
 | Column Name     | Data Type |  Details |
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
