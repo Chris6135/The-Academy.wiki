@@ -5,6 +5,7 @@ The Academy is an Instructables clone currently designed to have a light helleni
 ### 1. Hosting On Heroku
 
 ### 2. New accounts, secure login, and demo login (2 days.)
+  
 
 ### 3. Lessons (3 days.)
 
@@ -16,11 +17,11 @@ The Academy is an Instructables clone currently designed to have a light helleni
 
 ### 7. Search By Keywords(1.5 day.)
 
-### * Bonus 1: Views and Followers
+### Bonus 1: Views and Followers
 
-### *  Bonus 2: Content Categories. 
+### Bonus 2: Content Categories. 
 
-### *  Bonus 3: Auto PDFs
+### Bonus 3: Auto PDFs
 
 
 
