@@ -5,4 +5,4 @@ Welcome to the The-Academy wiki!
 
 * [MVP List](https://github.com/Chris6135/The-Academy/wiki/MVP-List)
 * [Schema](https://github.com/Chris6135/The-Academy/wiki/Schema)
-* [Sample State](https://github.com/Chris6135/The-Academy/wiki/sample-state)
+* [Sample State](https://github.com/Chris6135/The-Academy/wiki/Sample-State)
