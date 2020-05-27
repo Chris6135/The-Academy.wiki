@@ -26,6 +26,7 @@
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
 | title|string|not null, indexed|
+| body|string|not null|
 | photo_id | integer|not null, foreign_id, indexed|
 | author_id| Integer| not null, foreign_id, indexed|
 | category_id| integer| not null, foreign_id, indexed|
@@ -84,7 +85,7 @@
 | Column Name     | Data Type |  Details |
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
-| category|string|not null|
+| category|string|not null, indexed|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
