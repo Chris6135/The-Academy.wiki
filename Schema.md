@@ -28,14 +28,17 @@
 | title|string|not null, indexed|
 | photo_id | integer|not null, foreign_id, indexed|
 | author_id| Integer| not null, foreign_id, indexed|
-| category| string| not null|
+| category_id| integer| not null, foreign_id, indexed|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
+* indexed on `category_id, unique: true`
 * indexed on `photo_id, unique: true`
 * indexed on `author_id, unique: true`
 * `photo_id` references `photos`
 * `author_id` references `users`
+* `category_id` references `categories`
+
 
 
 ## Steps 
@@ -75,13 +78,12 @@
 
 
 
-## Photos
+## Categories
 | Column Name     | Data Type |  Details |
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
-| photo|blob|not null|
+| category|string|not null|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
-* `photo` is currently being stored as a _blob_, though this could easily be changed to an external _url_ if storing photos in the db is discouraged. 
 
