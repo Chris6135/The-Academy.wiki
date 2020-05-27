@@ -63,12 +63,14 @@
 | ----------- | ----------- |-------|
 | id | Integer|not null, primary key |
 | body|string|not null|
+|comment_type| string| not null|
 | parent_id|integer|foreign_id, indexed|
 | lesson_id| Integer| not null, foreign_id, indexed|
 |author_ id| integer| not null, foreign_id, indexed|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
+*comment types are either `question`, `comment`, or `tip`
 * indexed on `parent_id, unique: true`
 * indexed on `lesson_id, unique: true`
 * indexed on `author_id, unique: true`
