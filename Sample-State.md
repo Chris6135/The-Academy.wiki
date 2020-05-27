@@ -38,6 +38,7 @@
                      id: 1,
                      author_id: 2 ,
                      parent_id: null,
+                     comment_type: "comment"
                      body: "wow, what a great site, super helpful, wonder what I could build with this?",
                      created_at: datetime,
                      updated_at: datetime 
@@ -46,6 +47,7 @@
                       id: 3
                       author_id: 4 ,
                       parent_id: 1, 
+                     comment_type: "comment"
                       body: "C'mon man, its ok, but really? Change the world? I think you need to check 
                              yourselves",
                       created_at: datetime,
