@@ -7,7 +7,8 @@
                   author_id: 1,
                   title: "How to make a Lesson",
                   body: "a quick intro on how to make lessons",
-                  created_at: 5/26/19, 
+                  created_at: datetime
+                  updated_at: datetime
                   steps: [1,2,3],
                   comments:[1,2]
                    }
