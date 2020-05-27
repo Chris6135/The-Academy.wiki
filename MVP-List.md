@@ -2,6 +2,8 @@
 
 The Academy is an Instructables clone currently designed to have a light hellenistic twist to it. The functionality of the site should be identical to Instructables in that it allows users to upload do-it-yourself guides with step by step instructions, videos, and photos. 
 
+actions that can only be accomplished when logged in will be marked **L**
+
 ### 1. Hosting On Heroku
 
 ### 2. New accounts, secure login, and demo login (2 days.)
@@ -9,36 +11,35 @@ The Academy is an Instructables clone currently designed to have a light helleni
   * Users can use a Demo Login button to activate a dummy account and test features. 
 
 ### 3. Lessons (3 days.)
-  * Users can create a new Lesson. 
-  * Lessons can be created modularly , one step at a time. 
-  * Unfinished Lessons are automatically stored
-  * Unfinished Lessons can be accessed by the author and can be published or deleted. 
-  * Lessons can be published and viewed by all users - (no login required) 
+  * Users can create a new Lesson.**L**
+  * Lessons can be created modularly , one step at a time. **L**
+  * Unfinished Lessons are automatically stored 
+  * Unfinished Lessons can be accessed by the author and can be published or deleted. **L**
+  * Lessons can be published **L**
+  * published lessons can be seen by all users regardless of login status. 
   * Styled 
   * Lesson creator tool also styled
   * 2-3 seeds for later testing.
 
 ### 4 Media (2 days.)
-  * Users can add photos to their own published lessons. 
-  * Users can add videos to their own published lessons. 
+  * Users can add photos to their own published lessons. **L**
+  * Users can add videos to their own published lessons. **L**
   * Lessons are refactored to allow photos and videos at creation. 
   * Styled
 
 ### 5. Comments (1 day.)
-  * Logged in users can comment on Lessons
+  * Logged in users can comment on Lessons **L**
   * Comments are made as either Tips, Questions, or Comments, and are easily identified as such. 
-  * Users can reply to comments. 
-  * Users can delete, and edit comments they've already made. 
+  * Users can reply to comments. **L**
+  * Users can delete, and edit comments they've already made. **L**
   * Comments appear on Lessons Pages and user profile Pages. 
   * Styled
 
-### 6. Homepage (1 day)
-  * Website url links to a homepage which shows a number of lessons. 
-  * Styled
-
-### 7. Search-bar (1.5 day.)
+### 6. Search-bar (1.5 day.)
   * A search bar allows visitors to search for Lessons and Users using keywords. 
   * styled
+
+### 7. Production README
 -----------------------------
 
 ### Bonus 1: User Profiles
