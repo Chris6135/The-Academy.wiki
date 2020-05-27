@@ -16,6 +16,7 @@ actions that can only be accomplished when logged in will be marked **L**
   * Unfinished Lessons are automatically stored 
   * Unfinished Lessons can be accessed by the author and can be published or deleted. **L**
   * Lessons can be published **L**
+  * Published lessons can be edited by the user who published them  **L**
   * published lessons can be seen by all users regardless of login status. 
   * Styled 
   * Lesson creator tool also styled
