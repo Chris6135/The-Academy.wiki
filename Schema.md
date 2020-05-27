@@ -28,6 +28,7 @@
 | title|string|not null, indexed|
 | photo_id | integer|not null, foreign_id, indexed|
 | author_id| Integer| not null, foreign_id, indexed|
+| category| string| not null|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
