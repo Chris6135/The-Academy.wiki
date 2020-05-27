@@ -3,47 +3,47 @@
      entities: {
          lesson: {
                 1: {
-                    id:1,
-                    author_id: 1,
-                    title: "How to make a Lesson",
-                     body: "a quick intro on how to make lessons",
-                     created_at: 5/26/19, 
-                     steps: {
-                           1: {
-                               id: 1,
-                               title: " Step 1 - concept" ,
-                               body: "The first step to any lesson deciding what it is you want to teach! One lesson could 
-                                      change the world!!" 
-                               },
-                            2: {
-                                id: 2,
-                                title: " Step 2 - Making your Lesson", 
-                                body: "Once you've got your concept, next step is to log in, and click the "lesson
-                                       creator" tool and follow the steps!" 
-                                },
-                             3: {
-                                id: 3,
-                                title: " Step 3 - Find your Profile Pic" ,
-                                body: "All lessons require some kind of picture, be sure to find one before you start!" 
-                              }
+                  id:1,
+                  author_id: 1,
+                  title: "How to make a Lesson",
+                  body: "a quick intro on how to make lessons",
+                  created_at: 5/26/19, 
+                   steps: {
+                        1: {
+                          id: 1,
+                          title: " Step 1 - concept" ,
+                          body: "The first step to any lesson deciding what it is you want to teach! One lesson could 
+                            change the world!!" 
                             },
+                         2: {
+                            id: 2,
+                            title: " Step 2 - Making your Lesson", 
+                            body: "Once you've got your concept, next step is to log in, and click the "lesson
+                                  creator" tool and follow the steps!" 
+                             },
+                          3: {
+                             id: 3,
+                             title: " Step 3 - Find your Profile Pic" ,
+                             body: "All lessons require some kind of picture, be sure to find one before you start!" 
+                             }
+                           },
                   comments: {
-                           1: { 
-                               id: 1,
-                               author_id: 2 ,
-                               parent_id: null,
-                               body: "wow, what a great site, super helpful, wonder what I could build with this?",
-                               created_at: datetime,
-                               updated_at: datetime 
-                              },
+                          1: { 
+                            id: 1,
+                            author_id: 2 ,
+                            parent_id: null,
+                            body: "wow, what a great site, super helpful, wonder what I could build with this?",
+                            created_at: datetime,
+                            updated_at: datetime 
+                             },
                           3: { 
-                              id: 3
-                              author_id: 4 ,
-                              parent_id: 1, 
-                              body: "C'mon man, its ok, but really? Change the world? I think you need to check 
-                                    yourselves",
-                              created_at: datetime,
-                              updated_at: datetime
+                            id: 3
+                            author_id: 4 ,
+                            parent_id: 1, 
+                            body: "C'mon man, its ok, but really? Change the world? I think you need to check 
+                                   yourselves",
+                            created_at: datetime,
+                            updated_at: datetime
                            }
                        }
                    }
