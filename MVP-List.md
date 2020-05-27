@@ -39,7 +39,7 @@ actions that can only be accomplished when logged in will be marked **L**
   * A search bar allows visitors to search for Lessons and Users using keywords. 
   * styled
 
-### 7. Production README
+### 7. Production README (.5 days)
 -----------------------------
 
 ### Bonus 1: User Profiles
