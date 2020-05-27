@@ -50,15 +50,15 @@ actions that can only be accomplished when logged in will be marked **L**
 
 ### Bonus 2: Views, likes, favorites.
   * Each Lesson tracks the number of times its been viewed.
-  * Users can like Lessons. 
-  * Users can 'favorite' lessons. 
-  * Lessons will display how many times they've been liked
+  * Users can like Lessons.  **L**
+  * Users can 'favorite' lessons.  **L**
+  * Lessons will display how many times they've been liked 
   * Lessons will display how many times they've been added to a users favorite list. 
   * Users's Favorited lessons are accessible to anyone via their profiles. 
   * User's profiles will display the sum of likes, views, and favorites from all of their authored lessons. 
 
 ### Bonus 3: Followers
-  * Users can follow other users
+  * Users can follow other users  **L**
   * User's homepages will show lessons made by followed authors before others. 
 
 ### Bonus 3: Content Categories. 
