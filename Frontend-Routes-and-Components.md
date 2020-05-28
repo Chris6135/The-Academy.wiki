@@ -31,5 +31,9 @@ note: lesson creator has button to create a new step. The new step is then acces
     * `adminComponent` (If author)
 * `/user/:userId`
   * `userShow`
+    * `/user/:userId/drafts`
+      * `unpublishedLessons`
+    *`/user/:userId/edit`
+      * `userEditForm`
 * `/projects/search/:query`
   * `projectIndex`
