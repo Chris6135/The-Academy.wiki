@@ -33,7 +33,7 @@ note: lesson creator has button to create a new step. The new step is then acces
   * `userShow`
     * `/user/:userId/drafts`
       * `unpublishedLessons`
-    *`/user/:userId/edit`
+    * `/user/:userId/edit`
       * `userEditForm`
 * `/projects/search/:query`
   * `projectIndex`
