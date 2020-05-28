@@ -86,7 +86,7 @@
                   }
                 },
           ui: {
-              modal: lesson_creation_tool
+              modal: lesson_creation_tool, lesson_preview_page
               },
          errors: {
               login: ["Invalid username or password"],
