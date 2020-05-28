@@ -28,7 +28,7 @@ note: lesson creator has button to create a new step. The new step is then acces
     * `commentIndex`
       *  `commentIndexItem`
     * `commentNewForm`
-    *`adminComponent` (If author)
+    * `adminComponent` (If author)
 * `/user/:userId`
   * `userShow`
 * `/projects/search/:query`
