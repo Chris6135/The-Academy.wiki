@@ -26,7 +26,7 @@
 * `PATCH /api/step/:id` - Edits a step
 * `DELETE /api/step/:id` - Removes a step
 
-steps unested GET-Index request is ommitted. The nature of steps means that you would never want to see a list of steps from across lessons without being stored within the individual lesson. 
+steps unested GET-Index request is ommitted. The nature of steps means that you would never want to see a list of steps from across lessons without the context of the lesson they were intended for. 
 
 
 ### comments 
