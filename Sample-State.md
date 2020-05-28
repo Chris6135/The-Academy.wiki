@@ -8,6 +8,7 @@
                   title: "How to make a Lesson",
                   body: "a quick intro on how to make lessons",
                   category: "getting_started"
+                  published: true,
                   createdAt: datetime
                   updatedAt: datetime
                   steps: [1,2,3],
