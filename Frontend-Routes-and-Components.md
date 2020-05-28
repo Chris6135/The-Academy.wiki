@@ -17,7 +17,7 @@ The following routes, defined in App, will render components between the `NavBar
   * `lessonForm`
 * `/lesson/edit/lesson:id`
   * `lessonEditor`
-note: lesson creator has button to create a new step. The new step is then accessable via the lessonseEditor
+note: lesson creator has button to create a new step. The new step is then accessible via route from the lessonseEditor
     * `/step/:id`
       * `stepEditor`
   * `/lesson`
