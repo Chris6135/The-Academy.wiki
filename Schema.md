@@ -30,6 +30,7 @@
 | photo_id | integer|not null, foreign_id, indexed|
 | author_id| Integer| not null, foreign_id, indexed|
 | category_id| integer| not null, foreign_id, indexed|
+| published|boolean|not null|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
