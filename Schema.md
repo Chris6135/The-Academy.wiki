@@ -11,8 +11,11 @@
 |profile_photo_id|integer |foreign_id | 
 | password_digest|string|not null|
 | session_token| string|not null,, indexed,unique |
+| user_info|string|not null|
+| country| string|not null|
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
+
 
 * indexed on `username, unique: true`
 * indexed on `email, unique: true`
