@@ -15,9 +15,11 @@ actions that can only be accomplished when logged in will be marked **L**
   * Lessons can be created modularly , one step at a time. **L**
   * Unfinished Lessons are automatically stored 
   * Unfinished Lessons can be accessed by the author and can be published or deleted. **L**
+  * Lessons will be given a content category **L**
   * Lessons can be published **L**
   * Published lessons can be edited by the user who published them  **L**
   * published lessons can be seen by all users regardless of login status. 
+  * Published lessons can be seen by category 
   * Styled 
   * Lesson creator tool also styled
   * 2-3 seeds for later testing.
@@ -60,11 +62,6 @@ actions that can only be accomplished when logged in will be marked **L**
 ### Bonus 3: Followers
   * Users can follow other users  **L**
   * User's homepages will show lessons made by followed authors before others. 
-
-### Bonus 3: Content Categories. 
-  * Lessons will be refactored to include content tags. 
-  * The homepage will be refactored to have links to "content pages" 
-  * Content pages will only display lessons with a certain shared content tag. 
 
 ### Bonus 4: Auto PDFs
   * creating a lesson will automatically generate a link to a PDF version of the lesson. 
