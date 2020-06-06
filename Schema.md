@@ -93,4 +93,27 @@
 |created_at|datetime| not null|
 |updated_at|datetime| not null| 
 
+## Publishes
+| Column Name     | Data Type |  Details |
+| ----------- | ----------- |-------|
+| id | Integer|not null, primary key |
+| lesson_id | Integer|not null, foreign key|
+| category_id | Integer|not null, foreign key|
+| keywords | string_array|not null, foreign key|
+* indexed on `lesson_id, 
+ indexed on `category_id
+
+* `lesson_id` references `lessons`
+* `category_id` references `categories`
+
+
+
+
+
+| category|string|not null, indexed|
+|created_at|datetime| not null|
+|updated_at|datetime| not null| 
+
+
+
 
